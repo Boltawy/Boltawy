@@ -1,7 +1,5 @@
 #  Fixing the world, one commit at a time.
 
-> Low commits due to full-time work on another Github account, stay tuned...
-
  **Full-Stack dev** 
 
 +1 YOE building features in startups.  
